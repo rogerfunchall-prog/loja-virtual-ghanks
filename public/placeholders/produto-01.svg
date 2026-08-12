@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1200" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="g01" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fbe7eb"/><stop offset="1" stop-color="#efa8b6"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="1200" fill="url(#g01)"/>
+  <g fill="none" stroke="#1c1719" stroke-opacity="0.10" stroke-width="2">
+    <circle cx="450" cy="430" r="210"/>
+    <path d="M240 1200c0-260 94-430 210-430s210 170 210 430"/>
+  </g>
+  <text x="450" y="1130" text-anchor="middle" font-family="Jost, sans-serif"
+        font-size="30" letter-spacing="12" fill="#1c1719" fill-opacity="0.32">VITTORIA VITT</text>
+</svg>
